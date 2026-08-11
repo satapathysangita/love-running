@@ -8,6 +8,7 @@
   box-sizing: border-box;
 }
 
+
 /* General styles */
 body {
   min-height: 100vh;
@@ -135,5 +136,62 @@ main {
 #social-networks i {
     font-size: 160%;
     padding: 5%;
+    color: #3a3a3a;
+}
+#benefits-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+#circle-cover-bg {
+    background: url("../images/benefits-image.webp") no-repeat center center/cover;
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    max-width: 300px;
+    max-height: 300px;
+}
+
+@media screen and (min-width: 1200px) {
+    #benefits {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #benefits-physical,
+    #benefits-mental {
+        width: 30%;
+    }
+
+    #benefits-image {
+        width: 300px;
+    }
+}
+#times {
+    background: url("../images/dublin.webp") no-repeat center center/cover;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+#times > div {
+    color: #fafafa;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ffffff;
+    flex-basis: 200px; /* base width */
+    flex-grow: 1;      /* expand when space allows */
+}
+#times h3 {
+    color: #fafafa;
+}
+#meetups h2 {
+    text-align: center;
+    margin: 20px 0;
     color: #3a3a3a;
 }
